@@ -7,3 +7,4 @@ print(name , type(name))
 print(age , type(age))
 print(price , type(price))
 print(is_learning , type(is_learning))
+

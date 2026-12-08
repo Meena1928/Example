@@ -46,6 +46,4 @@ elif choice == 6:
 
 else:
     print("Invalid choice! Please select 1 to 6.")
-
-
-
+    
